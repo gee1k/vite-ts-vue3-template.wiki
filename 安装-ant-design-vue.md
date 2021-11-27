@@ -41,12 +41,19 @@ export default {
 
 ```
 
-> 修改 `main,ts` 引入 `UILoader.ts`
+> 修改 `src/plugins/index.ts` 引入 `UILoader.ts`
 
 ```js
-import UILoader from '@/plugins/UILoader'
+import UILoader from './UILoader'
+import { App } from 'vue'
 
-createApp(App).use(router).use(store).use(UILoader).mount('#app')
+export default {
+  install(app: App) {
+    //TODO: 加载需要的 Plugins
+    app.use(UILoader)
+  },
+}
+
 ```
 
 
