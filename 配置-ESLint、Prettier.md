@@ -32,7 +32,6 @@ module.exports = {
     'eslint:recommended',
     '@vue/typescript/recommended',
     'prettier',
-    '@vue/typescript/recommended',
     'plugin:prettier/recommended',
   ],
   plugins: ['prettier'],
