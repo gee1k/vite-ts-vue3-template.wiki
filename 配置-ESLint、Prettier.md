@@ -10,7 +10,7 @@ pnpm install --save-dev eslint eslint-plugin-vue
 ### 安装prettier
 
 ```bash
-pnpm install --save-dev prettier eslint-plugin-prettier @vue/eslint-config-prettier
+pnpm install --save-dev prettier eslint-config-prettier eslint-plugin-prettier
 ```
 
 ### 安装typescript支持
@@ -32,8 +32,8 @@ module.exports = {
     'eslint:recommended',
     '@vue/typescript/recommended',
     'prettier',
-    '@vue/prettier',
-    '@vue/prettier/@typescript-eslint',
+    '@vue/typescript/recommended',
+    'plugin:prettier/recommended',
   ],
   plugins: ['prettier'],
   parserOptions: {
